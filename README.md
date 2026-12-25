@@ -28,7 +28,6 @@ biblio is a scientific research paper search engine.
 2. **Staging & Deduplication (SQL)** ˚⟡˖ ࣪
    * Loaded raw records into an isolated staging table (`arxiv_staging`) to preserve source integrity.
    * Identified and removed duplicate records using window functions (`ROW_NUMBER()`) partitioned by `id`, `title`, and `authors`.
-   * Resolved `UNIQUE` constraint conflicts (`uq_doi`) on duplicate or empty DOI entries.
 
 3. **Standardization & Null Handling (SQL)** ˚⟡˖ ࣪
    * Replaced literal `\N` strings and empty strings with proper SQL `NULL` values across optional columns (`doi`, `report-no`).
