@@ -2,12 +2,12 @@
 biblio is a scientific research paper search engine.
 
 
-# Entity Relationship Diagram
+# Entity Relationship Diagram ⋆₊˚⊹
 
 <img width="1079" height="758" alt="image" src="https://github.com/user-attachments/assets/1864df8b-ae26-43b8-ae8a-de64238bbd3f" />
 
 
-# arXiv Metadata Cleaning 🧹🪣✨
+# arXiv Metadata Cleaning ⋆₊˚⊹
 
 ## Tech Stack ˚⟡˖ ࣪
 * **Database:** MySQL / PostgreSQL
@@ -38,12 +38,12 @@ biblio is a scientific research paper search engine.
    * Migrated cleaned records from the staging table into the production target schema.
 
 
-## Key Challenges I Solved ˚⟡˖ ࣪
+## Key Challenges I Solved ⋆₊˚⊹
 * **Bulk Import Performance:** Bypassed slow GUI import wizards by using `LOAD DATA LOCAL INFILE` with custom TSV escaping.
 * **Malformed JSON & Delimiters:** Handled embedded quotes, tabs, and newlines inside abstracts and author lists.
 * **Duplicate Resolution:** Safely deduplicated overlapping paper versions without losing valid metadata.
 
-## Resources & References ˚⟡˖ ࣪
+## Resources & References ⋆₊˚⊹
 * https://www.youtube.com/watch?v=4UltKCnnnTA&t=2928s
 * https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model
 
