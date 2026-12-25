@@ -7,7 +7,7 @@ biblio is a scientific research paper search engine.
 <img width="1079" height="758" alt="image" src="https://github.com/user-attachments/assets/1864df8b-ae26-43b8-ae8a-de64238bbd3f" />
 
 
-# arXiv jetadata Cleaning 🧹🪣✨
+# arXiv Metadata Cleaning 🧹🪣✨
 
 ## Tech Stack ˚⟡˖ ࣪
 * **Database:** MySQL / PostgreSQL
