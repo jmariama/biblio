@@ -1,7 +1,6 @@
 # biblio 📖⋆. 𐙚 ˚
 biblio is a scientific research paper search engine.
 
-Here's what I've done so far.
 
 # Entity Relationship Diagram
 
