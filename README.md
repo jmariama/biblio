@@ -45,4 +45,5 @@ biblio is a scientific research paper search engine.
 ## Resources & References ⋆₊˚⊹
 * https://www.youtube.com/watch?v=4UltKCnnnTA&t=2928s
 * https://en.wikipedia.org/wiki/Entity%E2%80%93relationship_model
+* https://www.freecodecamp.org/news/build-job-search-engine-postgresql-pgvector/
 
