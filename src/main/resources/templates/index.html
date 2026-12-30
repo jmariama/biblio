@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>biblio — expand ur mind</title>
+</head>
+<body>
+<h1>biblio</h1>
+
+
+<form action="/static" method="get">
+    <input type="text" name="q" th:value="${query}" placeholder="Search papers (e.g., neural networks, &quot;black hole&quot;)..." required>
+    <button type="submit">Search</button>
+</form>
+
+<div th:if="${results != null}">
+    <p th:if="${#lists.isEmpty(results)}">No papers found for "<span th:text="${query}"></span>".</p>
+
+    <div class="result" th:each="paper : ${results}">
+        <h3 th:text="${paper.title}">Paper Title</h3>
+        <div class="meta">
+            <span th:text="${paper.authors}">Authors</span> •
+            <span th:text="${paper.categories}">Category</span>
+        </div>
+        <p th:utext="${paper.snippet}">Highlighted abstract snippet...</p>
+    </div>
+</div>
+</body>
+</html>
