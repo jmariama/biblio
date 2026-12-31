@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Search Results</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+
+<a th:href="@{/}">Biblio</a>
+
+<form th:action="@{/search}" method="get">
+    <input type="text" name="q" th:value="${query}" placeholder="Search...">
+    <button type="submit">Search</button>
+</form>
+
+<p th:text="${results.size()} + ' results found'"></p>
+
+<div th:if="${results.isEmpty()}">
+    <p>No results found.</p>
+</div>
+
+<div th:each="item : ${results}">
+    <h3>
+        <a th:href="@{https://arxiv.org/abs/{id}(id=${item.paper_id})}"
+           th:text="${item.title}"
+           target="_blank"
+           rel="noopener noreferrer">Title</a>
+    </h3>
+    <p th:utext="${item.snippet}">Snippet</p>
+    <hr>
+</div>
+
+</body>
+</html>

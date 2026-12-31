@@ -22,19 +22,17 @@ public class SearchService {
 
         String sql = """
             SELECT
-                id,
+                paper_id,
                 title,
-                authors,
-                categories,
                 ts_headline(
                     'english',
                     abstract,
                     websearch_to_tsquery('english', :query),
                     'StartSel=<mark>, StopSel=</mark>, MaxWords=35, MinWords=15'
                 ) AS snippet,
-                ts_rank_cd(search_vector, websearch_to_tsquery('english', :query)) AS rank
+                ts_rank_cd(search_vec, websearch_to_tsquery('english', :query)) AS rank
             FROM papers
-            WHERE search_vector @@ websearch_to_tsquery('english', :query)
+            WHERE search_vec @@ websearch_to_tsquery('english', :query)
             ORDER BY rank DESC
             LIMIT :limit
             """;

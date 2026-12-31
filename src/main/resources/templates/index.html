@@ -8,7 +8,7 @@
 <h1>biblio</h1>
 
 
-<form action="/static" method="get">
+<form th:action="@{/search}" method="get">
     <input type="text" name="q" th:value="${query}" placeholder="Search papers (e.g., neural networks, &quot;black hole&quot;)..." required>
     <button type="submit">Search</button>
 </form>
